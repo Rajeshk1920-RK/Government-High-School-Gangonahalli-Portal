@@ -1,0 +1,2352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GHS Gangonahalli | Government High School</title>
+  <link rel="icon" type="image/png" href="gov_in (1).png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <i class="fas fa-landmark"></i>
+        <span id="topbarText">Official Website | Government of Karnataka | Department of School Education</span>
+      </div>
+      <div>
+        <a href="#"><i class="fas fa-globe"></i> Karnataka.gov.in</a>
+        <a href="#"><i class="fas fa-phone-alt"></i> 1800-123-4567</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TICKER -->
+  <div class="ticker-bar">
+    <div class="ticker-label"><i class="fas fa-bullhorn"></i> <span id="tickerLbl">Latest News</span></div>
+    <div class="ticker-track">
+      <div class="ticker-slides" id="tickerSlides"></div>
+    </div>
+    <div class="ticker-dots" id="tickerDots"></div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="school-brand">
+        <div class="emblem">
+          <img src="gov_in (1).png" alt="Karnataka State Emblem: Two gold lions standing on either side of a shield containing the state coat of arms with a red and blue design and white eagle at the top, with the state motto Satyameva Jayate inscribed below in green banner, representing the official seal of the Government of Karnataka." style="width:60px;height:60px;object-fit:contain;">
+        </div>
+        <div class="brand-text">
+          <h1 id="schoolName">Government High School</h1>
+          <p id="schoolLoc">Gangonahalli, Magadi Taluk, Bengaluru Rural</p>
+          <link rel="icon" type="image/png" href="gov_in (1).png">
+          <small id="schoolAffil">Affiliated to KSEEB | Est. 1965 | DISE Code: 29110101105</small>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="hdr-btn" id="darkBtn"><i class="fas fa-moon"></i></button>
+        <button class="hdr-btn orange" id="langBtn">
+          <i class="fas fa-language"></i> <span id="langLabel">ಕನ್ನಡ</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner" style="max-width:1280px;margin:auto;">
+      <button class="mobile-nav-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+      <div class="nav-links-wrap" id="navLinks">
+        <a class="nav-link active" data-section="home"><i class="fas fa-home"></i> <span class="nt"
+            id="nHome">Home</span></a>
+        <a class="nav-link" data-section="about"><i class="fas fa-info-circle"></i> <span class="nt" id="nAbout">About
+            Us</span></a>
+        <a class="nav-link" data-section="faculty"><i class="fas fa-chalkboard-user"></i> <span class="nt"
+            id="nFaculty">Faculty</span></a>
+        <a class="nav-link" data-section="gallery"><i class="fas fa-images"></i> <span class="nt"
+            id="nGallery">Gallery</span></a>
+        <a class="nav-link" data-section="notices"><i class="fas fa-newspaper"></i> <span class="nt"
+            id="nNotices">Notices</span></a>
+        <a class="nav-link" data-section="study"><i class="fas fa-book-open"></i> <span class="nt" id="nStudy">Study
+            Materials</span></a>
+        <a class="nav-link" data-section="tour"><i class="fas fa-video"></i> <span class="nt" id="nTour">Virtual
+            Tour</span></a>
+        <a class="nav-link" data-section="contact"><i class="fas fa-phone"></i> <span class="nt"
+            id="nContact">Contact</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="page">
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  HOME SECTION                                  -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section active" id="home-section">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-content">
+          <div class="hero-badge"><i class="fas fa-award"></i> <span id="hBadge">Government of Karnataka — Since
+              1997</span></div>
+          <h1 id="hTitle">Government High<br>School</h1>
+          <h2 id="hSub">Gangonahalli, Magadi Taluk</h2>
+          <p id="hDesc">Providing free, quality education to students of Gangonahalli and surrounding villages since
+            1997. Recognised for academic excellence, cultural richness and holistic student development.</p>
+          <div class="stats-row">
+            <div class="stat-box">
+              <div class="stat-num">86+</div>
+              <div class="stat-lbl" id="s1">Students</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">8</div>
+              <div class="stat-lbl" id="s2">Faculty</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">100%</div>
+              <div class="stat-lbl" id="s3">Free Education</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">1997</div>
+              <div class="stat-lbl" id="s4">Established</div>
+            </div>
+          </div>
+          <div class="hero-btns">
+            <button class="hero-btn primary" data-section="about"><i class="fas fa-info-circle"></i> <span
+                id="hBtn1">About School</span></button>
+            <button class="hero-btn secondary" data-section="tour"><i class="fas fa-play-circle"></i> <span
+                id="hBtn2">Virtual Tour</span></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home Cards -->
+      <div class="home-cards">
+        <div class="home-card" data-section="study">
+          <div class="card-icon" style="background:#fff4e8;color:#ebe5e1;"><i class="fas fa-book-open"></i></div>
+          <h3 id="hc1Title">Study Materials</h3>
+          <p id="hc1Desc">Download notes, previous year question papers and study resources for Classes 8, 9 and 10 —
+            all subjects covered.</p>
+          <div class="card-arrow" id="ca1">Explore <i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="home-card" data-section="notices">
+          <div class="card-icon" style="background:#e8f4ff;color:#003366;"><i class="fas fa-newspaper"></i></div>
+          <h3 id="hc2Title">Notices &amp; Circulars</h3>
+          <p id="hc2Desc">Stay updated with school notices, exam schedules, scholarship information and government
+            circulars.</p>
+          <div class="card-arrow" id="ca2">View All <i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="home-card" data-section="faculty">
+          <div class="card-icon" style="background:#e8fff2;color:#006633;"><i class="fas fa-users"></i></div>
+          <h3 id="hc3Title">Meet Our Faculty</h3>
+          <p id="hc3Desc">Our dedicated team of 8 qualified teachers committed to shaping the next generation of
+            Karnataka's leaders.</p>
+          <div class="card-arrow" id="ca3">Meet Team <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Notices Preview -->
+      <div class="notices-preview">
+        <!-- Header bar -->
+        <div class="notices-preview-header">
+          <div class="notices-preview-header-left">
+            <div class="notices-preview-icon"><i class="fas fa-bullhorn"></i></div>
+            <div>
+              <h3 id="npHead">Recent Notices</h3>
+              <p id="npSub">Important announcements &amp; circulars</p>
+            </div>
+          </div>
+          <div class="np-live-badge">
+            <div class="np-live-dot"></div>
+            <span id="npLive">Live</span>
+          </div>
+        </div>
+        <!-- Notice rows -->
+        <div class="notices-list-body">
+          <div class="notices-list" id="noticesPreviewList"></div>
+        </div>
+        <!-- Footer -->
+        <div class="notices-preview-footer">
+          <span class="np-count-text" id="npCountText">Showing latest notices</span>
+          <button class="view-all-btn" data-section="notices" id="npBtn">
+            <i class="fas fa-list-ul"></i> <span id="npBtnTxt">View All Notices</span>
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /home-section -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  ABOUT SECTION                                 -->
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- ABOUT SECTION -->
+    <!-- ══════════════════════════════════════════════ -->
+
+    <div class="section" id="about-section">
+
+      <!-- HERO -->
+      <div class="about-hero">
+
+        <div>
+
+          <div class="about-badge">
+            <i class="fas fa-school"></i>
+            <span id="aboutBadge">About Our School</span>
+          </div>
+
+          <h2 id="aboutTitle">Shaping Futures Since 1997</h2>
+
+          <p id="aboutDesc1">
+            Government High School, Gangonahalli was established in 1997 under the Department of School
+            Education, Government of Karnataka.
+          </p>
+
+          <p id="aboutDesc2">
+            We provide quality education for rural students and focus on academic excellence, discipline, leadership and
+            overall student development.
+          </p>
+
+        </div>
+
+        <!-- STATS -->
+        <div class="about-stats-col">
+
+          <div class="astat">
+            <div class="astat-num">1997</div>
+            <div class="astat-lbl" id="stat1">Established</div>
+          </div>
+
+          <div class="astat">
+            <div class="astat-num">86+</div>
+            <div class="astat-lbl" id="stat2">Students</div>
+          </div>
+
+          <div class="astat">
+            <div class="astat-num">8</div>
+            <div class="astat-lbl" id="stat3">Faculty</div>
+          </div>
+
+          <div class="astat">
+            <div class="astat-num">100%</div>
+            <div class="astat-lbl" id="stat4">Free Education</div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- VISION & MISSION -->
+      <div class="vm-grid">
+
+        <div class="vm-box vision">
+
+          <h3>
+            <i class="fas fa-eye"></i>
+            <span id="visionTitle">Our Vision</span>
+          </h3>
+
+          <p id="visionDesc">
+            To empower rural students through quality education, discipline, technology and values for a better future.
+          </p>
+
+        </div>
+
+        <div class="vm-box mission">
+
+          <h3>
+            <i class="fas fa-bullseye"></i>
+            <span id="missionTitle">Our Mission</span>
+          </h3>
+
+          <ul>
+            <li><i class="fas fa-check-circle"></i> <span id="mission1">Provide free quality education</span></li>
+
+            <li><i class="fas fa-check-circle"></i> <span id="mission2">Encourage digital learning</span></li>
+
+            <li><i class="fas fa-check-circle"></i> <span id="mission3">Support sports and cultural activities</span>
+            </li>
+
+            <li><i class="fas fa-check-circle"></i> <span id="mission4">Build discipline and leadership</span></li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- PRINCIPAL MESSAGE -->
+      <div class="principal-card">
+
+        <div class="principal-img-wrap">
+
+          <div class="principal-img">
+            <i class="fas fa-user"></i>
+          </div>
+
+          <h4>Sri. Noorulla</h4>
+
+          <p id="hmRole">Headmaster</p>
+
+          <small>GHS Gangonahalli</small>
+
+        </div>
+
+        <div class="principal-msg">
+
+          <blockquote id="hmQuote">
+            “Education is the foundation for building a successful future.”
+          </blockquote>
+
+          <p id="hmMsg1">
+            Our school is committed to providing equal educational opportunities for every student.
+          </p>
+
+          <p id="hmMsg2">
+            We focus on academic excellence, discipline, sports and character development.
+          </p>
+
+          <div class="signature">
+            — Sri. Noorulla
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- SCHOOL HISTORY -->
+      <div class="timeline">
+
+        <h3 class="timeline-title" id="historyTitle">
+          School History
+        </h3>
+
+        <div class="tl-items">
+
+          <div class="tl-item">
+
+            <div class="tl-dot"></div>
+
+            <div class="tl-content">
+
+              <div class="tl-year">28-05-1997</div>
+
+              <h4 id="historyHead1">School Established</h4>
+
+              <p id="historyDesc1">
+                Government High School, Gangonahalli was established under the Department of School
+                Education,
+                Government of Karnataka.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="tl-item">
+
+            <div class="tl-dot"></div>
+
+            <div class="tl-content">
+
+              <div class="tl-year">28-05-1997</div>
+
+              <h4 id="historyHead2">Infrastructure Development</h4>
+
+              <p id="historyDesc2">
+                New classrooms, library and sports facilities were developed for students.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="tl-item">
+
+            <div class="tl-dot"></div>
+
+            <div class="tl-content">
+
+              <div class="tl-year">2015</div>
+
+              <h4 id="historyHead3">Digital Learning</h4>
+
+              <p id="historyDesc3">
+                Computer education and smart learning facilities were introduced.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FACILITIES -->
+      <div class="timeline">
+
+        <h3 class="timeline-title" id="facilityTitle">
+          Facilities & Infrastructure
+        </h3>
+
+        <div class="infra-grid">
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#fff4e8;color:#e65c00;">
+              <i class="fas fa-school"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility1">Modern Classrooms</h4>
+
+              <p id="facilityDesc1">
+                Spacious and ventilated classrooms for better learning.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#e8f4ff;color:#003366;">
+              <i class="fas fa-book"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility2">Library</h4>
+
+              <p id="facilityDesc2">
+                Large collection of books and educational materials.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#e8fff2;color:#008844;">
+              <i class="fas fa-desktop"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility3">Computer Lab</h4>
+
+              <p id="facilityDesc3">
+                Digital learning and computer education for students.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#fff4e8;color:#e65c00;">
+              <i class="fas fa-futbol"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility4">Sports Ground</h4>
+
+              <p id="facilityDesc4">
+                Sports and physical activities for students.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#e8f4ff;color:#003366;">
+              <i class="fas fa-utensils"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility5">Mid-Day Meal</h4>
+
+              <p id="facilityDesc5">
+                Nutritious food provided daily for students.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="infra-card">
+
+            <div class="infra-icon" style="background:#e8fff2;color:#008844;">
+              <i class="fas fa-tint"></i>
+            </div>
+
+            <div>
+
+              <h4 id="facility6">Drinking Water</h4>
+
+              <p id="facilityDesc6">
+                Clean and safe drinking water facility available.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- ACHIEVEMENTS -->
+      <div class="achievements">
+        <h3 id="achieveTitle">
+          <i class="fas fa-trophy"></i>
+          School Achievements
+        </h3>
+        <div class="achieve-list">
+          <div class="achieve-item">
+            <div class="trophy">🏆</div>
+            <div>
+              <h4 id="achieve1">SSLC Results</h4>
+              <p id="achieveDesc1">
+                Excellent academic performance in board examinations.
+              </p>
+            </div>
+          </div>
+          <div class="achieve-item">
+            <div class="trophy">⚽</div>
+            <div>
+              <h4 id="achieve2">Sports Activities</h4>
+              <p id="achieveDesc2">
+                Students participate in district and taluk level sports events.
+              </p>
+            </div>
+          </div>
+          <div class="achieve-item">
+            <div class="trophy">💻</div>
+            <div>
+              <h4 id="achieve3">Digital Education</h4>
+              <p id="achieveDesc3">
+                Computer-based learning introduced successfully.
+              </p>
+            </div>
+          </div>
+          <div class="achieve-item">
+            <div class="trophy">🎭</div>
+            <div>
+              <h4 id="achieve4">Cultural Programs</h4>
+              <p id="achieveDesc4">
+                Students actively participate in cultural activities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  FACULTY SECTION                               -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="faculty-section">
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="facBadge">Our Teaching Staff</span>
+          <h2 class="sec-title" id="facTitle">Dedicated Educators</h2>
+          <p class="sec-sub" id="facSub">Meet our team of qualified and experienced teachers committed to student success.</p>
+        </div>
+      </div>
+      <div class="faculty-grid" id="facultyGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div><!-- /faculty-section -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  GALLERY SECTION                               -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="gallery-section">
+
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="galBadge">School Gallery</span>
+          <h2 class="sec-title" id="galTitle">Moments &amp; Memories</h2>
+          <p class="sec-sub" id="galSub">Capturing the vibrant life and achievements of GHS Gangonahalli.</p>
+        </div>
+      </div>
+
+      <div class="gallery-container">
+
+        <div class="gallery-card">
+          <img src="images/p2.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.29.51 PM.jpeg" alt="">
+          <div class="gallery-overlay"></div>
+        </div>
+
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.29.58 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.14 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.15 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.16 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.16 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.17 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.17 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.25 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.25 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.25 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.26 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.26 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.26 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.27 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.27 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.27 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.28 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.29 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.29 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.30 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.52 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.51 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.47 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.46 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.46 PM (1).jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.45 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/WhatsApp Image 2026-05-13 at 12.31.44 PM.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/p1.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/p3.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/p4.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/p5.jpeg" alt="">
+          <div class="gallery-overlay">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  NOTICES SECTION                               -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="notices-section">
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="notBadge">Notices &amp; Circulars</span>
+          <h2 class="sec-title" id="notTitle">Official Announcements</h2>
+          <p class="sec-sub" id="notSub">Stay updated with the latest school notices, circulars and important information.</p>
+        </div>
+      </div>
+      <div id="noticesFullList" class="notices-grid">
+        <div style="grid-column:1/-1;text-align:center;padding:3rem;color:#888;"><i class="fas fa-spinner fa-spin fa-2x"></i><br><br>Loading notices...</div>
+      </div>
+    </div><!-- /notices-section -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  STUDY MATERIALS SECTION                       -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="study-section">
+
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="studyBadge">Study Materials</span>
+          <h2 class="sec-title" id="studyTitle">Learning Resources</h2>
+          <p class="sec-sub" id="studySub">Free study materials, notes and question papers for Classes 8, 9 and 10.</p>
+        </div>
+      </div>
+
+      <!-- CLASS TABS -->
+      <div class="class-tabs">
+
+        <button class="class-tab active" onclick="showStudy('class8', this)">
+          8th Standard
+        </button>
+
+        <button class="class-tab" onclick="showStudy('class9', this)">
+          9th Standard
+        </button>
+
+        <button class="class-tab" onclick="showStudy('class10', this)">
+          10th Standard
+        </button>
+
+      </div>
+
+
+      <!-- =========================
+     8TH STANDARD
+========================= -->
+
+      <div class="study-content" id="class8">
+
+        <!-- Kannada -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#003366;">
+            <i class="fas fa-book"></i>
+            <h3>Kannada</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Kannada Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_FL_Part-1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Kannada Part 2</div>
+              </div>
+              <a href="books/class_8/8th_Kan_FL_Part-2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- English -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#006633;">
+            <i class="fas fa-book"></i>
+            <h3>English</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">English Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Eng_SL_Part_-_1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">English Part 2</div>
+              </div>
+
+              <a href="books/class_8/8th_Eng_SL_Part-2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Hindi -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#e65c00;">
+            <i class="fas fa-book"></i>
+            <h3>Hindi</h3>
+          </div>
+
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Hindi Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Hin_HL_Part-1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Hindi Part 2</div>
+              </div>
+
+              <a href="books/class_8/8th_Hindi_TL_Part-_2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Mathematics -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#8e44ad;">
+            <i class="fas fa-square-root-alt"></i>
+            <h3 id="subKannada">Mathematics</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Maths Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_Maths_Part-1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Maths Part 2</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_Maths_Part-2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Science -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#c0392b;">
+            <i class="fas fa-flask"></i>
+            <h3 id="subKannada">Science</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Science Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_Science_Part_-1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Science Part 2</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_Science_Part_-2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Social Science -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#c02bc0;">
+            <i class="fas fa-flask"></i>
+            <h3>Social Science</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Social Science Part 1</div>
+              </div>
+
+              <a href="books/class_8/social_science_part-1.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Social Science Part 2</div>
+              </div>
+
+              <a href="books/class_8/social_science_part-2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+        <!-- Physical Education -->
+        <div class="subject-block">
+          <div class="subj-head" style="background:#c0aa2b;">
+            <i class="fas fa-flask"></i>
+            <h3>Physical Education</h3>
+          </div>
+
+          <div class="materials-column">
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 1 BOOK</div>
+                <div class="material-name">Physical Education Part 1</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_PE_Part_-1_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+            <div class="material-item">
+              <div>
+                <div class="material-type">PART 2 BOOK</div>
+                <div class="material-name">Physical Education Part 2</div>
+              </div>
+
+              <a href="books/class_8/8th_Kan_PE_Part_-2_2025-26.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+            <div class="material-item">
+              <div>
+                <div class="material-type">QUESTION PAPERS</div>
+                <div class="material-name">Previous Year Papers</div>
+              </div>
+
+              <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+                Download
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+<!-- =========================
+     CLASS 9
+========================= -->
+
+    <div class="study-content" id="class9" style="display:none;">
+
+      <!-- Kannada -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#003366;">
+          <i class="fas fa-book"></i>
+          <h3>Kannada</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Kannada Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th  Kan  FL Part- 1 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Kannada Part 2</div>
+            </div>
+            <a href="books/class_9/9th_Kan_FL_Part_-2_2025_-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- English -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#006633;">
+          <i class="fas fa-book"></i>
+          <h3>English</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">English Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th_Eng_SL_Part_-_1_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">English Part 2</div>
+            </div>
+
+            <a href="books/class_9/9th_Eng_SL_Part_-_2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Hindi -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#e65c00;">
+          <i class="fas fa-book"></i>
+          <h3>Hindi</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Hindi Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th_Eng_SL_Part_-_2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Hindi Part 2</div>
+            </div>
+
+            <a href="books/class_9/9th_Hindi_TL_Part_-2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mathematics -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#8e44ad;">
+          <i class="fas fa-square-root-alt"></i>
+          <h3>Mathematics</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Maths Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th_Kan_Maths_Part-1_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Maths Part 2</div>
+            </div>
+
+            <a href="books/class_9/9th_Kan_Maths_Part-2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Science -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#c0392b;">
+          <i class="fas fa-flask"></i>
+          <h3>Science</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Science Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th_Kan_Science_Part_-_1_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Science Part 2</div>
+            </div>
+
+            <a href="books/class_9/9th_Kan_Science_Part_-_2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <!-- Social Science -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#2bc093;">
+          <i class="fas fa-flask"></i>
+          <h3>Social Science</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Social Science Part 1</div>
+            </div>
+
+            <a href="books/class_9/social_science_part-1.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Social Science Part 2</div>
+            </div>
+
+            <a href="books/class_9/social_science_part-2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <!-- Physical Education -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#a72bc0;">
+          <i class="fas fa-flask"></i>
+          <h3>Physical Education</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Physical Education Part 1</div>
+            </div>
+
+            <a href="books/class_9/9th_Kannada_PE_Part_-_1_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Physical Education Part 2</div>
+            </div>
+
+            <a href="books/class_9/9th_Kannada_PE_Part_-_2_2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- =========================
+     CLASS 10
+========================= -->
+
+    <div class="study-content" id="class10" style="display:none;">
+
+      <!-- Kannada -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#003366;">
+          <i class="fas fa-book"></i>
+          <h3>Kannada</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Kannada Part 1</div>
+            </div>
+
+            <a href="books/class_10/10th Kan FL  Part-1 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Kannada Part 2</div>
+            </div>
+            <a href="books/class_10/10th Kan FL  Part-2 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- English -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#006633;">
+          <i class="fas fa-book"></i>
+          <h3>English</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">English Part 1</div>
+            </div>
+
+            <a href="books/class_10/10th Eng SL Part - 1 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">English Part 2</div>
+            </div>
+
+            <a href="books/class_10/10th  Eng SL Part - 2 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Hindi -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#e65c00;">
+          <i class="fas fa-book"></i>
+          <h3>Hindi</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Hindi Part 1</div>
+            </div>
+
+            <a href="books/class_10/10th Hindi TL Part- 1  2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Hindi Part 2</div>
+            </div>
+
+            <a href="books/class_10/10th Hindi  TL Part- 2 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mathematics -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#8e44ad;">
+          <i class="fas fa-square-root-alt"></i>
+          <h3>Mathematics</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Maths Part 1</div>
+            </div>
+
+            <a href="books/class_10/10th Kan Maths Part- 1 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Maths Part 2</div>
+            </div>
+
+            <a href="books/class_10/10th Kan Maths Part - 2  2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <!-- Science -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#c0392b;">
+          <i class="fas fa-flask"></i>
+          <h3>Science</h3>
+        </div>
+        <div class="materials-column">
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Science Part 1</div>
+            </div>
+            <a href="books/class_10/10th Kan Science Part-1 2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Science Part 2</div>
+            </div>
+            <a href="books/class_10/10th Kan Science Part-2  2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <!-- Social Science -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#2bc044;">
+          <i class="fas fa-flask"></i>
+          <h3>Social Science</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Social Science Part 1</div>
+            </div>
+
+            <a href="books/class_10/social_science part-1.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Social Science Part 2</div>
+            </div>
+
+            <a href="books/class_10/social_science part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <!-- Physical Education -->
+      <div class="subject-block">
+        <div class="subj-head" style="background:#4068b1;">
+          <i class="fas fa-flask"></i>
+          <h3>Physical Education</h3>
+        </div>
+
+        <div class="materials-column">
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 1 BOOK</div>
+              <div class="material-name">Physical Education Part 1</div>
+            </div>
+
+            <a href="books/class_10/10th Kan PE Part -1  2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+          <div class="material-item">
+            <div>
+              <div class="material-type">PART 2 BOOK</div>
+              <div class="material-name">Physical Education Part 2</div>
+            </div>
+
+            <a href="books/class_10/10th Kan PE Part -2  2025-26.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+          <div class="material-item">
+            <div>
+              <div class="material-type">QUESTION PAPERS</div>
+              <div class="material-name">Previous Year Papers</div>
+            </div>
+
+            <a href="study-materials/8th/Kannada-Part2.pdf" download class="dl-btn">
+              Download
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div><!-- /study-section -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  VIRTUAL TOUR SECTION                          -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="tour-section">
+
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="tourBadge">Virtual Tour</span>
+          <h2 class="sec-title" id="tourTitle">Explore Our Campus</h2>
+          <p class="sec-sub" id="tourSub">Take a virtual walk through our school and its facilities.</p>
+        </div>
+      </div>
+
+      <div class="virtual-tour-box">
+        <iframe src="https://www.youtube.com/embed/TBalVhK9qoY" title="School Virtual Tour" allowfullscreen></iframe>
+      </div>
+
+      <!-- Info cards below video -->
+      <div class="tour-info-grid">
+        <div class="tour-info-card">
+          <div class="tour-info-icon" style="background:#e8f4ff;color:#003366;"><i class="fas fa-school"></i></div>
+          <h4>Modern Campus</h4>
+          <p>Spacious classrooms, library, computer lab and playground spread across a well-maintained campus.</p>
+        </div>
+        <div class="tour-info-card">
+          <div class="tour-info-icon" style="background:#fff4e8;color:#b8860b;"><i class="fas fa-map-marker-alt"></i></div>
+          <h4>Location</h4>
+          <p>Gangonahalli, Magadi Taluk, Bengaluru Rural — easily accessible from surrounding villages.</p>
+        </div>
+        <div class="tour-info-card">
+          <div class="tour-info-icon" style="background:#e8fff2;color:#006633;"><i class="fas fa-leaf"></i></div>
+          <h4>Green Environment</h4>
+          <p>A peaceful, green school environment that fosters focus, creativity and holistic learning.</p>
+        </div>
+      </div>
+
+    </div><!-- /tour-section -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!--  CONTACT SECTION                               -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="section" id="contact-section">
+      <div class="sec-head-box">
+        <div class="sec-head-inner">
+          <span class="sec-label" id="conBadge">Contact Us</span>
+          <h2 class="sec-title" id="conTitle">Get In Touch</h2>
+          <p class="sec-sub" id="conSub">We are happy to answer your questions. Reach us through any of the following.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Details Card -->
+        <div class="contact-card">
+          <h3 id="conCard1H">School Contact Details</h3>
+
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 id="addrHead">Address</h4>
+              <p id="addrVal">Gangonahalli, Magadi Taluk, Bengaluru Rural District, Karnataka — 562131,
+                India
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4 id="phoneHead">Phone Numbers</h4>
+              <p id="phoneVal">Office: +91 94814 05667<br>Helpline: +91 63991 01815</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4 id="emailHead">Email</h4>
+              <p>ghsgangonahalli@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4 id="timingsHead">School Timings</h4>
+              <p id="timingsVal">Monday – Friday: 9:30 AM – 4:30 PM<br>Saturday: 9:30 AM – 1:30 PM<br>Sunday
+                &amp;
+                Holidays: Closed</p>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=13.124222,77.083861&z=17&output=embed"
+              width="100%" height="260"
+              style="border:0;border-radius:18px;display:block;"
+              allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="GHS Gangonahalli Location">
+            </iframe>
+            <a class="map-open-btn" href="https://www.google.com/maps?q=13.124222,77.083861" target="_blank" rel="noopener">
+              <i class="fas fa-directions"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Staff Directory Card -->
+        <div class="contact-card">
+          <h3 id="conCard2H">Staff Directory</h3>
+          <ul class="staff-contacts">
+            <li>
+              <div>
+                <div class="name">Sri. Noorulla</div>
+                <div class="role" id="roleHM">Headmaster</div>
+              </div>
+              <span class="phone">94814 05667</span>
+            </li>
+            <li>
+              <div>
+                <div class="name">Sri. Manjunath Achar</div>
+                <div class="role" id="roleHindi">Hindi Teacher</div>
+              </div>
+              <span class="phone">—</span>
+            </li>
+            <li>
+              <div>
+                <div class="name">Sri. Krishnappa</div>
+                <div class="role" id="roleSS">Social Science</div>
+              </div>
+              <span class="phone">—</span>
+            </li>
+            <li>
+              <div>
+                <div class="name">Smt. Chandrakalla</div>
+                <div class="role" id="roleKannada">Kannada Teacher</div>
+              </div>
+              <span class="phone">—</span>
+            </li>
+            <li>
+              <div>
+                <div class="name">Sri. MD Azar</div>
+                <div class="role" id="roleSci">Science Teacher</div>
+              </div>
+              <span class="phone">—</span>
+            </li>
+            <li>
+              <div>
+                <div class="name">Sri. Vijay Kumar</div>
+                <div class="role" id="roleMath">Mathematics</div>
+              </div>
+              <span class="phone">—</span>
+            </li>
+          </ul>
+
+          <div style="margin-top:28px;padding:24px;background:var(--gray-100);border-radius:16px;">
+            <h4 id="admEnqHead" style="margin-bottom:12px;font-size:0.95rem;">📋 Admission Enquiry</h4>
+            <p id="admEnqDesc" style="font-size:0.85rem;color:var(--text-muted);line-height:1.7;">
+              For admissions to Classes 8, 9 and 10, contact the school office between 10 AM – 3 PM on
+              working
+              days.
+              Bring original TC, Aadhar, caste certificate and previous year marks card.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Admin Login Button -->
+      <div style="text-align:center;margin-top:48px;padding-bottom:32px;">
+        <button class="admin-trigger-btn" id="adminLoginTrigger" onclick="openAdminLogin()">
+          <i class="fas fa-shield-alt"></i> Admin Login
+        </button>
+      </div>
+
+    </div><!-- /contact-section -->
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- ADMIN LOGIN MODAL -->
+  <!-- ══════════════════════════════════════════════ -->
+  <div class="admin-overlay" id="adminOverlay" style="display:none;">
+    <div class="admin-login-box">
+      <button class="admin-close-btn" onclick="closeAdminLogin()"><i class="fas fa-times"></i></button>
+      <div class="admin-login-logo">
+        <div class="login-logo-ring"></div>
+        <i class="fas fa-shield-alt"></i>
+      </div>
+      <h2>Admin Portal</h2>
+      <p class="admin-login-sub">GHS Gangonahalli — Secure Access</p>
+      <div id="adminLoginError" class="admin-error" style="display:none;"></div>
+      <div class="admin-field">
+        <label>Email</label>
+        <div class="admin-input-wrap"><i class="fas fa-envelope"></i><input type="email" id="adminEmail" placeholder="admin@ghsgangonahalli.in" autocomplete="off"></div>
+      </div>
+      <div class="admin-field">
+        <label>Password</label>
+        <div class="admin-input-wrap"><i class="fas fa-lock"></i><input type="password" id="adminPassword" placeholder="••••••••" onkeydown="if(event.key==='Enter')doAdminLogin()"></div>
+      </div>
+      <button class="admin-login-btn" id="adminLoginBtn" onclick="doAdminLogin()">
+        <i class="fas fa-sign-in-alt"></i> Login
+      </button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- ADMIN PANEL (Full Screen) -->
+  <!-- ══════════════════════════════════════════════ -->
+  <div class="admin-panel" id="adminPanel" style="display:none;">
+
+    <!-- Sidebar -->
+    <div class="ap-sidebar">
+      <div class="ap-brand">
+        <div class="ap-brand-icon"><i class="fas fa-shield-alt"></i></div>
+        <div>
+          <div class="ap-brand-title">Admin Panel</div>
+          <div class="ap-brand-sub">GHS Gangonahalli</div>
+        </div>
+      </div>
+      <div class="ap-user" id="apUser"></div>
+      <div class="ap-nav-label">MANAGE</div>
+      <nav class="ap-nav">
+        <button class="ap-nav-btn active" data-tab="gallery" onclick="switchAdminTab('gallery',this)">
+          <span class="ap-nav-icon"><i class="fas fa-images"></i></span> Gallery
+        </button>
+        <button class="ap-nav-btn" data-tab="faculty" onclick="switchAdminTab('faculty',this)">
+          <span class="ap-nav-icon"><i class="fas fa-chalkboard-user"></i></span> Faculty
+        </button>
+        <button class="ap-nav-btn" data-tab="notices" onclick="switchAdminTab('notices',this)">
+          <span class="ap-nav-icon"><i class="fas fa-newspaper"></i></span> Notices
+        </button>
+        <button class="ap-nav-btn" data-tab="study" onclick="switchAdminTab('study',this)">
+          <span class="ap-nav-icon"><i class="fas fa-book-open"></i></span> Study Materials
+        </button>
+        <button class="ap-nav-btn" data-tab="ticker" onclick="switchAdminTab('ticker',this)">
+          <span class="ap-nav-icon"><i class="fas fa-bullhorn"></i></span> News Ticker
+        </button>
+      </nav>
+      <div class="ap-sidebar-footer">
+        <button class="ap-logout-btn" onclick="doAdminLogout()">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="ap-main">
+
+      <!-- ── GALLERY TAB ── -->
+      <div class="ap-tab active" id="ap-tab-gallery">
+        <div class="ap-tab-header">
+          <div>
+            <h2><i class="fas fa-images"></i> Gallery</h2>
+            <p class="ap-tab-sub">Upload school photos directly — stored in Supabase</p>
+          </div>
+          <button class="ap-add-btn" onclick="openAddGallery()"><i class="fas fa-plus"></i> Add Photo</button>
+        </div>
+        <div class="ap-toast" id="galleryMsg"></div>
+        <div class="ap-gallery-grid" id="apGalleryGrid">
+          <div class="ap-loading"><i class="fas fa-spinner fa-spin"></i> Loading gallery...</div>
+        </div>
+      </div>
+
+      <!-- ── FACULTY TAB ── -->
+      <div class="ap-tab" id="ap-tab-faculty">
+        <div class="ap-tab-header">
+          <div>
+            <h2><i class="fas fa-chalkboard-user"></i> Faculty</h2>
+            <p class="ap-tab-sub">Add staff photos — uploaded directly to Supabase Storage</p>
+          </div>
+          <button class="ap-add-btn" onclick="openAddFaculty()"><i class="fas fa-plus"></i> Add Faculty</button>
+        </div>
+        <div class="ap-toast" id="facultyMsg"></div>
+        <div class="ap-faculty-grid" id="apFacultyGrid">
+          <div class="ap-loading"><i class="fas fa-spinner fa-spin"></i> Loading faculty...</div>
+        </div>
+      </div>
+
+      <!-- ── NOTICES TAB ── -->
+      <div class="ap-tab" id="ap-tab-notices">
+        <div class="ap-tab-header">
+          <div>
+            <h2><i class="fas fa-newspaper"></i> Notices</h2>
+            <p class="ap-tab-sub">Publish important announcements for students & parents</p>
+          </div>
+          <button class="ap-add-btn" onclick="openAddNotice()"><i class="fas fa-plus"></i> Add Notice</button>
+        </div>
+        <div class="ap-toast" id="noticesMsg"></div>
+        <div class="ap-list" id="apNoticesList">
+          <div class="ap-loading"><i class="fas fa-spinner fa-spin"></i> Loading notices...</div>
+        </div>
+      </div>
+
+      <!-- ── STUDY MATERIALS TAB ── -->
+      <div class="ap-tab" id="ap-tab-study">
+        <div class="ap-tab-header">
+          <div>
+            <h2><i class="fas fa-book-open"></i> Study Materials</h2>
+            <p class="ap-tab-sub">Upload PDFs to Supabase or link Google Drive files</p>
+          </div>
+          <button class="ap-add-btn" onclick="openAddStudy()"><i class="fas fa-plus"></i> Add Material</button>
+        </div>
+        <div class="ap-toast" id="studyMsg"></div>
+        <div class="ap-list" id="apStudyList">
+          <div class="ap-loading"><i class="fas fa-spinner fa-spin"></i> Loading materials...</div>
+        </div>
+      </div>
+
+      <!-- ── NEWS TICKER TAB ── -->
+      <div class="ap-tab" id="ap-tab-ticker">
+        <div class="ap-tab-header">
+          <div>
+            <h2><i class="fas fa-bullhorn"></i> News Ticker</h2>
+            <p class="ap-tab-sub">Scrolling news shown at the top of the website</p>
+          </div>
+          <button class="ap-add-btn" onclick="openAddTicker()"><i class="fas fa-plus"></i> Add News</button>
+        </div>
+        <div class="ap-toast" id="tickerMsg"></div>
+        <div class="ap-list" id="apTickerList">
+          <div class="ap-loading"><i class="fas fa-spinner fa-spin"></i> Loading ticker...</div>
+        </div>
+      </div>
+
+    </div><!-- /ap-main -->
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- ALL MODALS (inside admin-panel) -->
+    <!-- ══════════════════════════════════════════════ -->
+
+    <!-- GALLERY MODAL -->
+    <div class="apm-overlay" id="addGalleryModal" style="display:none;">
+      <div class="apm-box">
+        <div class="apm-header">
+          <h3><i class="fas fa-image"></i> Add Gallery Photo</h3>
+          <button class="apm-close" onclick="closeApm('addGalleryModal');resetGalForm()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="apm-body">
+          <div class="upload-zone" id="galUploadZone" onclick="document.getElementById('newGalPhotoFile').click()" ondragover="apDragOver(event,'galUploadZone')" ondragleave="apDragLeave('galUploadZone')" ondrop="apDrop(event,'newGalPhotoFile','gal')">
+            <img id="galPhotoPreview" src="" alt="" style="display:none;">
+            <div id="galZonePlaceholder">
+              <div class="uz-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="uz-title">Click or drag photo here</div>
+              <div class="uz-sub">JPG, PNG, WEBP — max 5 MB</div>
+            </div>
+            <div class="uz-change" id="galZoneChange" style="display:none;"><i class="fas fa-sync-alt"></i> Change Photo</div>
+          </div>
+          <input type="file" id="newGalPhotoFile" accept="image/*" style="display:none;" onchange="handleImgSelect(this,'gal')">
+          <div class="uz-progress-wrap" id="galProgressWrap">
+            <div class="uz-progress-track"><div class="uz-progress-bar" id="galProgressBar"></div></div>
+            <span id="galProgressLabel"></span>
+          </div>
+          <div class="apm-field"><label>Caption (English) <span class="req">*</span></label><input type="text" id="newGalCapEn" placeholder="School Annual Day 2024"></div>
+          <div class="apm-field"><label>Caption (ಕನ್ನಡ)</label><input type="text" id="newGalCapKn" placeholder="ಶಾಲಾ ವಾರ್ಷಿಕೋತ್ಸವ 2024"></div>
+        </div>
+        <div class="apm-footer">
+          <button class="apm-cancel" onclick="closeApm('addGalleryModal');resetGalForm()">Cancel</button>
+          <button class="apm-save" id="galSaveBtn" onclick="saveGalleryImage()"><i class="fas fa-cloud-upload-alt"></i> Upload & Save</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FACULTY MODAL -->
+    <div class="apm-overlay" id="addFacultyModal" style="display:none;">
+      <div class="apm-box">
+        <div class="apm-header">
+          <h3><i class="fas fa-user-plus"></i> Add Faculty Member</h3>
+          <button class="apm-close" onclick="closeApm('addFacultyModal');resetFacForm()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="apm-body">
+          <!-- Photo upload -->
+          <div class="fac-upload-row">
+            <div class="fac-upload-zone" id="facUploadZone" onclick="document.getElementById('newFacPhotoFile').click()" ondragover="apDragOver(event,'facUploadZone')" ondragleave="apDragLeave('facUploadZone')" ondrop="apDrop(event,'newFacPhotoFile','fac')">
+              <img id="facPhotoPreview" src="" alt="" style="display:none;">
+              <div id="facZonePlaceholder">
+                <i class="fas fa-camera-retro"></i>
+                <span>Photo</span>
+              </div>
+              <div class="fac-uz-change" id="facZoneChange" style="display:none;"><i class="fas fa-sync-alt"></i></div>
+            </div>
+            <input type="file" id="newFacPhotoFile" accept="image/*" style="display:none;" onchange="handleImgSelect(this,'fac')">
+            <div class="fac-upload-info">
+              <div class="uz-progress-wrap" id="facProgressWrap">
+                <div class="uz-progress-track"><div class="uz-progress-bar" id="facProgressBar"></div></div>
+                <span id="facProgressLabel"></span>
+              </div>
+              <p class="fac-upload-hint">Click photo area or drag image. JPG/PNG, max 3 MB. Optional but recommended.</p>
+            </div>
+          </div>
+          <!-- Fields in 2-col grid -->
+          <div class="apm-grid2">
+            <div class="apm-field"><label>Full Name <span class="req">*</span></label><input type="text" id="newFacName" placeholder="Sri. Noorulla"></div>
+            <div class="apm-field"><label>Employee ID</label><input type="text" id="newFacId" placeholder="EMP-2024-001"></div>
+            <div class="apm-field"><label>Subject <span class="req">*</span></label><input type="text" id="newFacSubj" placeholder="Mathematics"></div>
+            <div class="apm-field"><label>Qualification</label><input type="text" id="newFacQual" placeholder="B.Ed, M.Sc"></div>
+            <div class="apm-field"><label>Role (English) <span class="req">*</span></label><input type="text" id="newFacRole" placeholder="Subject Teacher"></div>
+            <div class="apm-field"><label>Role (ಕನ್ನಡ)</label><input type="text" id="newFacRoleKn" placeholder="ವಿಷಯ ಶಿಕ್ಷಕರು"></div>
+          </div>
+        </div>
+        <div class="apm-footer">
+          <button class="apm-cancel" onclick="closeApm('addFacultyModal');resetFacForm()">Cancel</button>
+          <button class="apm-save" id="facSaveBtn" onclick="saveFaculty()"><i class="fas fa-cloud-upload-alt"></i> Upload & Save</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTICE MODAL -->
+    <div class="apm-overlay" id="addNoticeModal" style="display:none;">
+      <div class="apm-box">
+        <div class="apm-header">
+          <h3><i class="fas fa-newspaper"></i> Add Notice</h3>
+          <button class="apm-close" onclick="closeApm('addNoticeModal')"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="apm-body">
+          <div class="apm-field"><label>Title (English) <span class="req">*</span></label><input type="text" id="newNotTitle" placeholder="Annual Exam Schedule 2024"></div>
+          <div class="apm-field"><label>Title (ಕನ್ನಡ)</label><input type="text" id="newNotTitleKn" placeholder="ವಾರ್ಷಿಕ ಪರೀಕ್ಷೆ ವೇಳಾಪಟ್ಟಿ 2024"></div>
+          <div class="apm-field"><label>Description (English)</label><textarea id="newNotDesc" rows="3" placeholder="Exams will be conducted from..."></textarea></div>
+          <div class="apm-field"><label>Description (ಕನ್ನಡ)</label><textarea id="newNotDescKn" rows="3" placeholder="ಪರೀಕ್ಷೆಗಳು ದಿನಾಂಕದಿಂದ ನಡೆಯಲಿವೆ..."></textarea></div>
+          <div class="apm-field"><label>Tag</label>
+            <div class="apm-tag-group" id="noticeTagGroup">
+              <button type="button" class="tag-opt active" onclick="selectTag(this,'New')">🆕 New</button>
+              <button type="button" class="tag-opt" onclick="selectTag(this,'Important')">❗ Important</button>
+              <button type="button" class="tag-opt" onclick="selectTag(this,'Exam')">📝 Exam</button>
+              <button type="button" class="tag-opt" onclick="selectTag(this,'Scholarship')">🎓 Scholarship</button>
+              <button type="button" class="tag-opt" onclick="selectTag(this,'Event')">🎉 Event</button>
+            </div>
+            <input type="hidden" id="newNotTag" value="New">
+          </div>
+        </div>
+        <div class="apm-footer">
+          <button class="apm-cancel" onclick="closeApm('addNoticeModal')">Cancel</button>
+          <button class="apm-save" id="notSaveBtn" onclick="saveNotice()"><i class="fas fa-save"></i> Save Notice</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STUDY MATERIAL MODAL -->
+    <div class="apm-overlay" id="addStudyModal" style="display:none;">
+      <div class="apm-box">
+        <div class="apm-header">
+          <h3><i class="fas fa-book-open"></i> Add Study Material</h3>
+          <button class="apm-close" onclick="closeApm('addStudyModal')"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="apm-body">
+          <!-- Upload mode toggle -->
+          <div class="study-mode-toggle">
+            <button type="button" class="smt-btn active" id="smtFile" onclick="setStudyMode('file')"><i class="fas fa-file-pdf"></i> Upload PDF</button>
+            <button type="button" class="smt-btn" id="smtLink" onclick="setStudyMode('link')"><i class="fab fa-google-drive"></i> Drive Link</button>
+          </div>
+          <!-- PDF Upload zone -->
+          <div id="studyFileZone">
+            <div class="upload-zone sm-upload-zone" id="studyUploadZone" onclick="document.getElementById('newStudyFile').click()" ondragover="apDragOver(event,'studyUploadZone')" ondragleave="apDragLeave('studyUploadZone')" ondrop="apDrop(event,'newStudyFile','study')">
+              <div id="studyZonePlaceholder">
+                <div class="uz-icon"><i class="fas fa-file-pdf"></i></div>
+                <div class="uz-title">Click or drag PDF here</div>
+                <div class="uz-sub">PDF — max 20 MB</div>
+              </div>
+              <div class="uz-file-selected" id="studyFileSelected" style="display:none;">
+                <i class="fas fa-file-pdf" style="color:#e53935;font-size:2rem;"></i>
+                <span id="studyFileName"></span>
+              </div>
+            </div>
+            <input type="file" id="newStudyFile" accept=".pdf,application/pdf" style="display:none;" onchange="handleStudyFile(this)">
+            <div class="uz-progress-wrap" id="studyProgressWrap" style="display:none;">
+              <div class="uz-progress-bar" id="studyProgressBar"></div>
+              <span id="studyProgressLabel">Uploading PDF...</span>
+            </div>
+          </div>
+          <!-- Drive link -->
+          <div id="studyLinkZone" style="display:none;">
+            <div class="apm-field"><label>Google Drive / URL <span class="req">*</span></label><input type="url" id="newStudyUrl" placeholder="https://drive.google.com/file/d/..."></div>
+          </div>
+          <div class="apm-grid2">
+            <div class="apm-field"><label>Class <span class="req">*</span></label>
+              <select id="newStudyClass">
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10">Class 10</option>
+              </select>
+            </div>
+            <div class="apm-field"><label>Type <span class="req">*</span></label>
+              <select id="newStudyType">
+                <option value="textbook">Textbook Part 1</option>
+                <option value="textbook2">Textbook Part 2</option>
+                <option value="qp_prev">Previous Year Paper</option>
+                <option value="qp_model">Model Paper</option>
+              </select>
+            </div>
+            <div class="apm-field"><label>Subject (English) <span class="req">*</span></label><input type="text" id="newStudySubj" placeholder="Mathematics"></div>
+            <div class="apm-field"><label>Subject (ಕನ್ನಡ)</label><input type="text" id="newStudySubjKn" placeholder="ಗಣಿತ"></div>
+          </div>
+        </div>
+        <div class="apm-footer">
+          <button class="apm-cancel" onclick="closeApm('addStudyModal')">Cancel</button>
+          <button class="apm-save" id="studySaveBtn" onclick="saveStudyMaterial()"><i class="fas fa-cloud-upload-alt"></i> Upload & Save</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TICKER MODAL -->
+    <div class="apm-overlay" id="addTickerModal" style="display:none;">
+      <div class="apm-box apm-box-sm">
+        <div class="apm-header">
+          <h3><i class="fas fa-bullhorn"></i> Add News Item</h3>
+          <button class="apm-close" onclick="closeApm('addTickerModal')"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="apm-body">
+          <div class="apm-field"><label>News Text (English) <span class="req">*</span></label><input type="text" id="newTickerEn" placeholder="📢 Admission open for 2025-26..."></div>
+          <div class="apm-field"><label>News Text (ಕನ್ನಡ)</label><input type="text" id="newTickerKn" placeholder="📢 2025-26ನೇ ಸಾಲಿನ ಪ್ರವೇಶ ತೆರೆದಿದೆ..."></div>
+        </div>
+        <div class="apm-footer">
+          <button class="apm-cancel" onclick="closeApm('addTickerModal')">Cancel</button>
+          <button class="apm-save" onclick="saveTickerItem()"><i class="fas fa-save"></i> Save</button>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /admin-panel -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 id="fSchool">GHS Gangonahalli</h3>
+          <p id="fDesc">Government High School, Gangonahalli — committed to free, quality education for
+            rural Karnataka since 1997. Under Dept. of School Education &amp; Literacy, Govt. of Karnataka.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/GhssGangonahalli" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@GHSGANGONAHALLI" class="social-btn"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/919481405667" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 id="fQL">Quick Links</h4>
+          <ul>
+            <li><a data-section="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a data-section="faculty"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+            <li><a data-section="gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a data-section="notices"><i class="fas fa-chevron-right"></i> Notices</a></li>
+            <li><a data-section="study"><i class="fas fa-chevron-right"></i> Study Materials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Govt. Portals</h4>
+          <ul>
+            <li><a href="https://schooleducation.kar.nic.in" target="_blank"><i class="fas fa-external-link-alt"></i>
+                School Education Dept.</a></li>
+            <li><a href="https://kseeb.kar.nic.in" target="_blank"><i class="fas fa-external-link-alt"></i> KSEEB
+                Official</a></li>
+            <li><a href="https://karnataka.gov.in" target="_blank"><i class="fas fa-external-link-alt"></i> Karnataka
+                Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Gangonahalli, Magadi — 562131</a></li>
+            <li><a href="tel:+919481405667"><i class="fas fa-phone"></i> +91 94814 05667</a></li>
+            <li><a href="mailto:ghsgangonahalli@gmail.com"><i class="fas fa-envelope"></i> ghsgangonahalli@gmail.com</a>
+            </li>
+            <li><a href="#"><i class="fas fa-clock"></i> Mon–Sat: 9:30 AM – 4:30 PM</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <span id="fCopyright">© 2025 Government High School, Gangonahalli. All Rights Reserved.</span>
+        <span class="govt-stamp" id="fStamp">Official School Website | Karnataka Govt.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
