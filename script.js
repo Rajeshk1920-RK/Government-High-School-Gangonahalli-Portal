@@ -820,8 +820,41 @@ const noticesData = [
 
 async function renderNotices() {
   const containers = ['noticesPreviewList', 'noticesFullList'];
-  let items = [];
+  let items = noticesData;
 
+  const renderItems = (itemsToRender) => {
+    containers.forEach(cid => {
+      const el = document.getElementById(cid);
+      if (!el) return;
+      const limit = cid === 'noticesPreviewList' ? 4 : itemsToRender.length;
+      const shown = itemsToRender.slice(0, limit);
+      el.innerHTML = shown.map((n, i) => `
+        <div class="notice-item">
+          <div class="notice-index">${String(i + 1).padStart(2, '0')}</div>
+          <div class="notice-body">
+            <div class="notice-meta-row">
+              <span class="notice-tag" data-tag="${n.tag}" data-tag-kn="${n.tagKn}">
+                <i class="fas fa-tag"></i> ${currentLang === 'kn' ? n.tagKn : n.tag}
+              </span>
+              <span class="notice-date"><i class="fas fa-calendar-alt"></i> ${n.date || ''}</span>
+            </div>
+            <h4 class="notice-title" data-en="${n.title}" data-kn="${n.titleKn}">${currentLang === 'kn' ? n.titleKn : n.title}</h4>
+            <p class="notice-desc" data-en="${n.desc}" data-kn="${n.descKn}">${currentLang === 'kn' ? n.descKn : n.desc}</p>
+          </div>
+        </div>
+      `).join('');
+      // Update count text on preview
+      const countEl = document.getElementById('npCountText');
+      if (countEl && cid === 'noticesPreviewList') {
+        countEl.textContent = `Showing ${shown.length} of ${itemsToRender.length} notices`;
+      }
+    });
+  };
+
+  // 1. Initial render with static data
+  renderItems(items);
+
+  // 2. Fetch from DB and re-render if successful
   try {
     const { data, error } = await getSB().from('notices').select('*').order('created_at', { ascending: false });
     if (!error && data && data.length > 0) {
@@ -831,40 +864,11 @@ async function renderNotices() {
         tag: n.tag || 'New', tagKn: n.tag || 'New',
         date: new Date(n.created_at).toLocaleDateString('en-IN')
       }));
-    } else {
-      // fallback to hardcoded
-      items = noticesData;
+      renderItems(items);
     }
   } catch(e) {
-    items = noticesData;
+    // Already rendered static fallback
   }
-
-  containers.forEach(cid => {
-    const el = document.getElementById(cid);
-    if (!el) return;
-    const limit = cid === 'noticesPreviewList' ? 4 : items.length;
-    const shown = items.slice(0, limit);
-    el.innerHTML = shown.map((n, i) => `
-      <div class="notice-item">
-        <div class="notice-index">${String(i + 1).padStart(2, '0')}</div>
-        <div class="notice-body">
-          <div class="notice-meta-row">
-            <span class="notice-tag" data-tag="${n.tag}" data-tag-kn="${n.tagKn}">
-              <i class="fas fa-tag"></i> ${currentLang === 'kn' ? n.tagKn : n.tag}
-            </span>
-            <span class="notice-date"><i class="fas fa-calendar-alt"></i> ${n.date || ''}</span>
-          </div>
-          <h4 class="notice-title" data-en="${n.title}" data-kn="${n.titleKn}">${currentLang === 'kn' ? n.titleKn : n.title}</h4>
-          <p class="notice-desc" data-en="${n.desc}" data-kn="${n.descKn}">${currentLang === 'kn' ? n.descKn : n.desc}</p>
-        </div>
-      </div>
-    `).join('');
-    // Update count text on preview
-    const countEl = document.getElementById('npCountText');
-    if (countEl && cid === 'noticesPreviewList') {
-      countEl.textContent = `Showing ${shown.length} of ${items.length} notices`;
-    }
-  });
 }
 
 /* ── FACULTY DATA ─────────────────────────────────── */
@@ -941,7 +945,58 @@ async function renderFaculty() {
     ? 'ಜ್ಞಾನವೇ ಬಲ — ವಿದ್ಯೆಯೇ ಸೇವೆ'
     : 'Knowledge is Power — Education is Service';
 
-  let list = [];
+  const renderList = (items) => {
+    el.innerHTML = items.map((f, i) => {
+      const idNo        = f.employee_id || String(i + 1).padStart(3, '0');
+      const subject     = currentLang === 'kn' ? f.subjectKn : f.subject;
+      const qualification = currentLang === 'kn' ? f.qualificationKn : f.qualification;
+      const photoHTML   = f.photo
+        ? `<img src="${f.photo}" alt="${f.name}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"
+             onerror="this.style.display='none';this.nextSibling.style.display='flex'">`
+        : '';
+      return `
+      <div class="faculty-card">
+        <div class="faculty-card-top">
+          <div class="id-school-bar">
+            <div class="logo-circle"><i class="fas fa-school" style="font-size:0.6rem;"></i></div>
+            <div class="id-school-name">GHSS Gangonahalli</div>
+          </div>
+          <div class="id-card-label"><span>IDENTITY CARD</span></div>
+          <div class="id-photo-wrap">
+            <div class="id-photo">${photoHTML}<i class="fas ${f.icon || 'fa-user-tie'}" style="${f.photo ? 'display:none' : ''}"></i></div>
+          </div>
+          <div class="id-name-section">
+            <div class="id-name">${f.name}</div>
+            <div class="id-role">${subject}</div>
+          </div>
+        </div>
+        <div class="id-body">
+          <div class="id-info-row">
+            <span class="id-info-label">${idLabel} No</span>
+            <span class="id-info-colon">:</span>
+            <span class="id-info-value">#GHSS-${idNo}</span>
+          </div>
+          <div class="id-info-row">
+            <span class="id-info-label">${subjectLabel}</span>
+            <span class="id-info-colon">:</span>
+            <span class="id-info-value">${subject}</span>
+          </div>
+          <div class="id-info-row">
+            <span class="id-info-label">${qualificationLabel}</span>
+            <span class="id-info-colon">:</span>
+            <span class="id-info-value">${qualification}</span>
+          </div>
+        </div>
+        <div class="id-slogan">${sloganText}</div>
+      </div>`;
+    }).join('');
+  };
+
+  // 1. Initial render with static data
+  let list = facultyData.map((f, i) => ({ ...f, _idx: i }));
+  renderList(list);
+
+  // 2. Fetch from DB and re-render if successful
   try {
     const { data, error } = await getSB().from('faculty').select('*').order('created_at', { ascending: true });
     if (!error && data && data.length > 0) {
@@ -954,57 +1009,11 @@ async function renderFaculty() {
         icon: 'fa-user-tie',
         _idx: i
       }));
-    } else {
-      list = facultyData.map((f, i) => ({ ...f, _idx: i }));
+      renderList(list);
     }
   } catch(e) {
-    list = facultyData.map((f, i) => ({ ...f, _idx: i }));
+    // Already rendered static data, do nothing
   }
-
-  el.innerHTML = list.map((f, i) => {
-    const idNo        = f.employee_id || String(i + 1).padStart(3, '0');
-    const subject     = currentLang === 'kn' ? f.subjectKn : f.subject;
-    const qualification = currentLang === 'kn' ? f.qualificationKn : f.qualification;
-    const photoHTML   = f.photo
-      ? `<img src="${f.photo}" alt="${f.name}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"
-           onerror="this.style.display='none';this.nextSibling.style.display='flex'">`
-      : '';
-    return `
-    <div class="faculty-card">
-      <div class="faculty-card-top">
-        <div class="id-school-bar">
-          <div class="logo-circle"><i class="fas fa-school" style="font-size:0.6rem;"></i></div>
-          <div class="id-school-name">GHSS Gangonahalli</div>
-        </div>
-        <div class="id-card-label"><span>IDENTITY CARD</span></div>
-        <div class="id-photo-wrap">
-          <div class="id-photo">${photoHTML}<i class="fas ${f.icon || 'fa-user-tie'}" style="${f.photo ? 'display:none' : ''}"></i></div>
-        </div>
-        <div class="id-name-section">
-          <div class="id-name">${f.name}</div>
-          <div class="id-role">${subject}</div>
-        </div>
-      </div>
-      <div class="id-body">
-        <div class="id-info-row">
-          <span class="id-info-label">${idLabel} No</span>
-          <span class="id-info-colon">:</span>
-          <span class="id-info-value">#GHSS-${idNo}</span>
-        </div>
-        <div class="id-info-row">
-          <span class="id-info-label">${subjectLabel}</span>
-          <span class="id-info-colon">:</span>
-          <span class="id-info-value">${subject}</span>
-        </div>
-        <div class="id-info-row">
-          <span class="id-info-label">${qualificationLabel}</span>
-          <span class="id-info-colon">:</span>
-          <span class="id-info-value">${qualification}</span>
-        </div>
-      </div>
-      <div class="id-slogan">${sloganText}</div>
-    </div>`;
-  }).join('');
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
@@ -1244,26 +1253,31 @@ const galleryData = [
 async function renderGallery() {
   const el = document.getElementById('galleryGrid');
   if (!el) return;
-  let items = [];
+  let items = galleryData;
 
+  const renderItems = (itemsToRender) => {
+    el.innerHTML = itemsToRender.map(g => `
+      <div class="gallery-item">
+        <img src="${g.src}" alt="${currentLang === 'kn' ? g.captionKn : g.caption}" loading="lazy"
+          onerror="this.src='https://placehold.co/400x300?text=Photo'">
+        <div class="gallery-caption">${currentLang === 'kn' ? g.captionKn : g.caption}</div>
+      </div>
+    `).join('');
+  };
+
+  // 1. Initial render with static data
+  renderItems(items);
+
+  // 2. Fetch from DB and re-render if successful
   try {
     const { data, error } = await getSB().from('gallery').select('*').order('created_at', { ascending: false });
     if (!error && data && data.length > 0) {
       items = data.map(g => ({ src: g.src, caption: g.caption, captionKn: g.caption_kn || g.caption }));
-    } else {
-      items = galleryData;
+      renderItems(items);
     }
   } catch(e) {
-    items = galleryData;
+    // Already rendered static fallback
   }
-
-  el.innerHTML = items.map(g => `
-    <div class="gallery-item">
-      <img src="${g.src}" alt="${currentLang === 'kn' ? g.captionKn : g.caption}" loading="lazy"
-        onerror="this.src='https://placehold.co/400x300?text=Photo'">
-      <div class="gallery-caption">${currentLang === 'kn' ? g.captionKn : g.caption}</div>
-    </div>
-  `).join('');
 }
 
 /* ── RE-RENDER DYNAMIC SECTIONS ON LANG CHANGE ────── */
@@ -1277,22 +1291,9 @@ async function rerenderDynamic() {
 }
 
 /* ── INIT ─────────────────────────────────────────── */
-document.addEventListener('DOMContentLoaded', async () => {
+document.addEventListener('DOMContentLoaded', () => {
 
-  /* Load Supabase ticker first so news shows from DB */
-  await loadTickerFromDB();
-
-  buildTicker();
-  startTicker();
-
-  /* Load all sections from Supabase (falls back to static if empty) */
-  await Promise.all([
-    renderNotices(),
-    renderFaculty(),
-    renderGallery(),
-  ]);
-  renderStudy();
-
+  /* Initialize UI components immediately */
   initHero();
   initNavigation();
   initMobileNav();
@@ -1307,6 +1308,23 @@ document.addEventListener('DOMContentLoaded', async () => {
       rerenderDynamic();
     });
   }
+
+  /* Load data asynchronously without blocking UI */
+  (async () => {
+    /* Load Supabase ticker first so news shows from DB */
+    await loadTickerFromDB();
+
+    buildTicker();
+    startTicker();
+
+    /* Load all sections from Supabase (falls back to static if empty) */
+    await Promise.all([
+      renderNotices(),
+      renderFaculty(),
+      renderGallery(),
+    ]);
+    renderStudy();
+  })();
 });
 
 /* Load ticker news from Supabase, replace static items if found */
